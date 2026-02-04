@@ -1,0 +1,49 @@
+﻿@model IEnumerable<TravelDataAccess.Models.Trip>
+
+@{
+    ViewData["Title"] = "Trip List";
+    var role = Context.Session.GetString("Role");
+}
+
+<h2>Trip List</h2>
+
+@if (role == "Admin")
+{
+    <p>
+        <a asp-action="Create">Create New Trip</a>
+    </p>
+}
+
+<table border="1" cellpadding="5">
+    <thead>
+        <tr>
+            <th>Code</th>
+            <th>Destination</th>
+            <th>Price</th>
+            <th>Status</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Code</td>
+                <td>@item.Destination</td>
+                <td>@item.Price</td>
+                <td>@item.Status</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.TripID">Details</a>
+
+                    @if (role == "Admin")
+                    {
+                        <text> | </text>
+                        <a asp-action="Edit" asp-route-id="@item.TripID">Edit</a>
+                        <text> | </text>
+                        <a asp-action="Delete" asp-route-id="@item.TripID">Delete</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

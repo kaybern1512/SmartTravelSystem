@@ -1,0 +1,14 @@
+D:\PRN222\SmartTravelSystem\TravelDataAccess\bin\Debug\net8.0\TravelDataAccess.deps.json
+D:\PRN222\SmartTravelSystem\TravelDataAccess\bin\Debug\net8.0\TravelDataAccess.runtimeconfig.json
+D:\PRN222\SmartTravelSystem\TravelDataAccess\bin\Debug\net8.0\TravelDataAccess.dll
+D:\PRN222\SmartTravelSystem\TravelDataAccess\bin\Debug\net8.0\TravelDataAccess.pdb
+D:\PRN222\SmartTravelSystem\TravelDataAccess\obj\Debug\net8.0\TravelDataAccess.csproj.AssemblyReference.cache
+D:\PRN222\SmartTravelSystem\TravelDataAccess\obj\Debug\net8.0\TravelDataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN222\SmartTravelSystem\TravelDataAccess\obj\Debug\net8.0\TravelDataAccess.AssemblyInfoInputs.cache
+D:\PRN222\SmartTravelSystem\TravelDataAccess\obj\Debug\net8.0\TravelDataAccess.AssemblyInfo.cs
+D:\PRN222\SmartTravelSystem\TravelDataAccess\obj\Debug\net8.0\TravelDataAccess.csproj.CoreCompileInputs.cache
+D:\PRN222\SmartTravelSystem\TravelDataAccess\obj\Debug\net8.0\TravelDataAccess.dll
+D:\PRN222\SmartTravelSystem\TravelDataAccess\obj\Debug\net8.0\refint\TravelDataAccess.dll
+D:\PRN222\SmartTravelSystem\TravelDataAccess\obj\Debug\net8.0\TravelDataAccess.pdb
+D:\PRN222\SmartTravelSystem\TravelDataAccess\obj\Debug\net8.0\TravelDataAccess.genruntimeconfig.cache
+D:\PRN222\SmartTravelSystem\TravelDataAccess\obj\Debug\net8.0\ref\TravelDataAccess.dll

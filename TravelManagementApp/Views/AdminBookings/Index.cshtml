@@ -1,0 +1,83 @@
+﻿@model IEnumerable<TravelDataAccess.Models.Booking>
+
+@{
+    ViewData["Title"] = "Manage Bookings (Admin)";
+    string status = ViewBag.Status as string ?? "Pending";
+}
+
+<h2>Manage Bookings (Admin)</h2>
+
+@if (ViewBag.Success != null)
+{
+    <p style="color:green">@ViewBag.Success</p>
+}
+@if (ViewBag.Error != null)
+{
+    <p style="color:red">@ViewBag.Error</p>
+}
+
+<hr />
+
+<form method="get" asp-action="Index">
+    <label>Filter status: </label>
+    <select name="status">
+        <option value="Pending" selected="@(status=="Pending")">Pending</option>
+        <option value="Confirmed" selected="@(status=="Confirmed")">Confirmed</option>
+        <option value="Cancelled" selected="@(status=="Cancelled")">Cancelled</option>
+        <option value="All" selected="@(status=="All")">All</option>
+    </select>
+    <button type="submit">Apply</button>
+</form>
+
+<br />
+
+<table border="1" cellpadding="5">
+    <thead>
+        <tr>
+            <th>BookingID</th>
+            <th>BookingDate</th>
+            <th>Status</th>
+            <th>Customer</th>
+            <th>Trip</th>
+            <th>Trip Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.BookingID</td>
+                <td>@item.BookingDate</td>
+                <td>@item.Status</td>
+                <td>@item.Customer?.Code - @item.Customer?.FullName</td>
+                <td>@item.Trip?.Code - @item.Trip?.Destination</td>
+                <td>@item.Trip?.Status</td>
+                <td>
+                    @if (item.Status == "Pending")
+                    {
+                        <form asp-action="Confirm" method="post" style="display:inline">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="id" value="@item.BookingID" />
+                            <button type="submit">Confirm</button>
+                        </form>
+
+                        <form asp-action="Cancel" method="post" style="display:inline">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="id" value="@item.BookingID" />
+                            <button type="submit">Cancel</button>
+                        </form>
+                    }
+                    else
+                    {
+                        <span>-</span>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<p>
+    <a asp-controller="Home" asp-action="Index">Back to Menu</a>
+</p>

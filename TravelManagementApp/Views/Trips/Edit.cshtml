@@ -1,0 +1,44 @@
+﻿@model TravelDataAccess.Models.Trip
+
+@{
+    ViewData["Title"] = "Edit Trip";
+}
+
+<h2>Edit Trip</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="TripID" />
+
+    <div>
+        <label>Code</label><br />
+        <input asp-for="Code" />
+        <span asp-validation-for="Code"></span>
+    </div>
+
+    <div>
+        <label>Destination</label><br />
+        <input asp-for="Destination" />
+        <span asp-validation-for="Destination"></span>
+    </div>
+
+    <div>
+        <label>Price</label><br />
+        <input asp-for="Price" />
+        <span asp-validation-for="Price"></span>
+    </div>
+
+    <div>
+        <label>Status</label><br />
+        <select asp-for="Status" asp-items="ViewBag.StatusList"></select>
+    </div>
+
+    <br />
+    <button type="submit">Save</button>
+    <a asp-action="Index">Back</a>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

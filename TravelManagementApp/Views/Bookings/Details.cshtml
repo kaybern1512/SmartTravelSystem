@@ -1,0 +1,23 @@
+﻿@model TravelDataAccess.Models.Booking
+
+@{
+    ViewData["Title"] = "Booking Details";
+}
+
+<h2>Booking Details</h2>
+
+<p><b>Booking ID:</b> @Model.BookingID</p>
+<p><b>Booking Date:</b> @Model.BookingDate</p>
+<p><b>Status:</b> @Model.Status</p>
+
+<hr />
+
+<h3>Trip Info</h3>
+<p><b>Trip Code:</b> @Model.Trip?.Code</p>
+<p><b>Destination:</b> @Model.Trip?.Destination</p>
+<p><b>Price:</b> @Model.Trip?.Price</p>
+<p><b>Trip Status:</b> @Model.Trip?.Status</p>
+
+<p>
+    <a asp-action="Index">Back to List</a>
+</p>

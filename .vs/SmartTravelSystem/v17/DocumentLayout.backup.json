@@ -1,0 +1,549 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PRN222\\SmartTravelSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\views\\adminbookings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\views\\adminbookings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\controllers\\adminbookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\controllers\\adminbookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\views\\bookings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\views\\bookings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\views\\bookings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\views\\bookings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\views\\bookings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\views\\bookings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\views\\trips\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\views\\trips\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\views\\trips\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\views\\trips\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\views\\trips\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\views\\trips\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\views\\trips\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\views\\trips\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\controllers\\tripscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\controllers\\tripscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\ultis\\bookingvalidationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\ultis\\bookingvalidationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\ultis\\tripvalidationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\ultis\\tripvalidationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F82801F8-8ADB-4805-9923-641C6A43A90D}|TravelDataAccess\\TravelDataAccess.csproj|d:\\prn222\\smarttravelsystem\\traveldataaccess\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F82801F8-8ADB-4805-9923-641C6A43A90D}|TravelDataAccess\\TravelDataAccess.csproj|solutionrelative:traveldataaccess\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F82801F8-8ADB-4805-9923-641C6A43A90D}|TravelDataAccess\\TravelDataAccess.csproj|d:\\prn222\\smarttravelsystem\\traveldataaccess\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F82801F8-8ADB-4805-9923-641C6A43A90D}|TravelDataAccess\\TravelDataAccess.csproj|solutionrelative:traveldataaccess\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|d:\\prn222\\smarttravelsystem\\travelmanagementapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2A4D86F-B78B-457D-B1B6-9FF1FE398B2A}|TravelManagementApp\\TravelManagementApp.csproj|solutionrelative:travelmanagementapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F82801F8-8ADB-4805-9923-641C6A43A90D}|TravelDataAccess\\TravelDataAccess.csproj|d:\\prn222\\smarttravelsystem\\traveldataaccess\\models\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F82801F8-8ADB-4805-9923-641C6A43A90D}|TravelDataAccess\\TravelDataAccess.csproj|solutionrelative:traveldataaccess\\models\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F82801F8-8ADB-4805-9923-641C6A43A90D}|TravelDataAccess\\TravelDataAccess.csproj|d:\\prn222\\smarttravelsystem\\traveldataaccess\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F82801F8-8ADB-4805-9923-641C6A43A90D}|TravelDataAccess\\TravelDataAccess.csproj|solutionrelative:traveldataaccess\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F82801F8-8ADB-4805-9923-641C6A43A90D}|TravelDataAccess\\TravelDataAccess.csproj|d:\\prn222\\smarttravelsystem\\traveldataaccess\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F82801F8-8ADB-4805-9923-641C6A43A90D}|TravelDataAccess\\TravelDataAccess.csproj|solutionrelative:traveldataaccess\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F82801F8-8ADB-4805-9923-641C6A43A90D}|TravelDataAccess\\TravelDataAccess.csproj|d:\\prn222\\smarttravelsystem\\traveldataaccess\\data\\dbtravelcentercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F82801F8-8ADB-4805-9923-641C6A43A90D}|TravelDataAccess\\TravelDataAccess.csproj|solutionrelative:traveldataaccess\\data\\dbtravelcentercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1646721036:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2102939616:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:976861845:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 378,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1424,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\AdminBookings\\Index.cshtml",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Views\\AdminBookings\\Index.cshtml",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\AdminBookings\\Index.cshtml",
+              "RelativeToolTip": "TravelManagementApp\\Views\\AdminBookings\\Index.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwv1MAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T09:57:26.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Bookings\\Index.cshtml",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Views\\Bookings\\Index.cshtml",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Bookings\\Index.cshtml",
+              "RelativeToolTip": "TravelManagementApp\\Views\\Bookings\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T09:21:21.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TravelManagementApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T08:25:40.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\appsettings.json",
+              "RelativeDocumentMoniker": "TravelManagementApp\\appsettings.json",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\appsettings.json",
+              "RelativeToolTip": "TravelManagementApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-03T08:09:46.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Program.cs",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Program.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Program.cs",
+              "RelativeToolTip": "TravelManagementApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:09:48.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "TravelManagementApp\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:23:23.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminBookingsController.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Controllers\\AdminBookingsController.cs",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Controllers\\AdminBookingsController.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Controllers\\AdminBookingsController.cs",
+              "RelativeToolTip": "TravelManagementApp\\Controllers\\AdminBookingsController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAADwv14AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:14:52.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Bookings\\Create.cshtml",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Views\\Bookings\\Create.cshtml",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Bookings\\Create.cshtml",
+              "RelativeToolTip": "TravelManagementApp\\Views\\Bookings\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T09:21:45.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Bookings\\Details.cshtml",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Views\\Bookings\\Details.cshtml",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Bookings\\Details.cshtml",
+              "RelativeToolTip": "TravelManagementApp\\Views\\Bookings\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T09:22:03.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Controllers\\BookingsController.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "TravelManagementApp\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAA0wIoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:14:26.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Trips\\Details.cshtml",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Views\\Trips\\Details.cshtml",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Trips\\Details.cshtml",
+              "RelativeToolTip": "TravelManagementApp\\Views\\Trips\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T09:01:37.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Trips\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Views\\Trips\\Edit.cshtml",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Trips\\Edit.cshtml",
+              "RelativeToolTip": "TravelManagementApp\\Views\\Trips\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T09:01:13.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Trips\\Create.cshtml",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Views\\Trips\\Create.cshtml",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Trips\\Create.cshtml",
+              "RelativeToolTip": "TravelManagementApp\\Views\\Trips\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T09:00:56.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "TravelManagementApp\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T08:55:53.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Trips\\Index.cshtml",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Views\\Trips\\Index.cshtml",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Trips\\Index.cshtml",
+              "RelativeToolTip": "TravelManagementApp\\Views\\Trips\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T08:55:37.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BookingValidationHelper.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Ultis\\BookingValidationHelper.cs",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Ultis\\BookingValidationHelper.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Ultis\\BookingValidationHelper.cs",
+              "RelativeToolTip": "TravelManagementApp\\Ultis\\BookingValidationHelper.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADwv14AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:52:30.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TripValidationHelper.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Ultis\\TripValidationHelper.cs",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Ultis\\TripValidationHelper.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Ultis\\TripValidationHelper.cs",
+              "RelativeToolTip": "TravelManagementApp\\Ultis\\TripValidationHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:41:47.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TripsController.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Controllers\\TripsController.cs",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Controllers\\TripsController.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Controllers\\TripsController.cs",
+              "RelativeToolTip": "TravelManagementApp\\Controllers\\TripsController.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAADwv94AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:36:16.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelDataAccess\\Class1.cs",
+              "RelativeDocumentMoniker": "TravelDataAccess\\Class1.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelDataAccess\\Class1.cs",
+              "RelativeToolTip": "TravelDataAccess\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T15:02:34.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TravelManagementApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:24:46.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "TravelManagementApp\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelManagementApp\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "TravelManagementApp\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T08:24:18.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelDataAccess\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "TravelDataAccess\\Models\\Booking.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelDataAccess\\Models\\Booking.cs",
+              "RelativeToolTip": "TravelDataAccess\\Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:17:00.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Trip.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelDataAccess\\Models\\Trip.cs",
+              "RelativeDocumentMoniker": "TravelDataAccess\\Models\\Trip.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelDataAccess\\Models\\Trip.cs",
+              "RelativeToolTip": "TravelDataAccess\\Models\\Trip.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:17:12.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelDataAccess\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "TravelDataAccess\\Models\\Customer.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelDataAccess\\Models\\Customer.cs",
+              "RelativeToolTip": "TravelDataAccess\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:17:04.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelDataAccess\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "TravelDataAccess\\Models\\Admin.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelDataAccess\\Models\\Admin.cs",
+              "RelativeToolTip": "TravelDataAccess\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:16:52.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DBTravelCenterContext.cs",
+              "DocumentMoniker": "D:\\PRN222\\SmartTravelSystem\\TravelDataAccess\\Data\\DBTravelCenterContext.cs",
+              "RelativeDocumentMoniker": "TravelDataAccess\\Data\\DBTravelCenterContext.cs",
+              "ToolTip": "D:\\PRN222\\SmartTravelSystem\\TravelDataAccess\\Data\\DBTravelCenterContext.cs",
+              "RelativeToolTip": "TravelDataAccess\\Data\\DBTravelCenterContext.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:14:11.201Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

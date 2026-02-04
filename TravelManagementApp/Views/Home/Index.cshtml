@@ -1,0 +1,28 @@
+﻿@{
+    ViewData["Title"] = "Main Menu";
+    var role = Context.Session.GetString("Role");
+    var name = role == "Admin"
+        ? Context.Session.GetString("AdminName")
+        : Context.Session.GetString("CustomerName");
+}
+
+<h2>Main Menu</h2>
+<p>Welcome: <b>@name</b> (Role: <b>@role</b>)</p>
+@if (Context.Session.GetString("Role") == "Admin")
+{
+    <li><a asp-controller="AdminBookings" asp-action="Index">Manage Bookings</a></li>
+}
+
+<ul>
+    @if (role == "Admin")
+    {
+        <li><a asp-controller="Trips" asp-action="Index">Manage Trips</a></li>
+        <li><a asp-controller="AdminBookings" asp-action="Index">Approve/Cancel Bookings</a></li>
+    }
+    else
+    {
+        <li><a asp-controller="Trips" asp-action="Index">Trip List (Available)</a></li>
+        <li><a asp-controller="Bookings" asp-action="Index">My Bookings</a></li>
+    }
+    <li><a asp-controller="Account" asp-action="Logout">Logout</a></li>
+</ul>
